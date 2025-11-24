@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background: #111;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#searchBox {
+    width: 280px;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+#searchBtn {
+    padding: 12px 20px;
+    background: #e50914;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#searchBtn:hover {
+    background: #b00610;
+}
+
+/* Netflix Grid Layout */
+#movieGrid {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.movie-card {
+    background: #151515;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: transform .3s;
+}
+
+.movie-card:hover {
+    transform: scale(1.07);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.movie-card h3 {
+    margin: 10px;
+    font-size: 16px;
+}
+
+.movie-card p {
+    margin: 0 10px 10px;
+    color: #bbb;
+}
